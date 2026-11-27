@@ -1,0 +1,6 @@
+ID,Source IP,Destination IP,Protocol,Packet Size,Risk Score,Risk Level,Reason,Recommendation,Incident Status
+"1","192.168.1.10","8.8.8.8","TCP","1200","0","Low","No unusual pattern detected.","Continue monitoring traffic.","New"
+"2","192.168.1.15","1.1.1.1","UDP","800","0","Low","No unusual pattern detected.","Continue monitoring traffic.","New"
+"3","192.168.1.20","192.168.1.1","HTTP","500","0","Low","No unusual pattern detected.","Continue monitoring traffic.","New"
+"4","10.0.0.5","192.168.1.100","TCP","4500","70","High","Unusually large packet size detected.","Investigate the traffic record and verify its source.","New"
+"5","192.168.1.25","8.8.4.4","UDP","950","0","Low","No unusual pattern detected.","Continue monitoring traffic.","New"
